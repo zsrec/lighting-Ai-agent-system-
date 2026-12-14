@@ -1,0 +1,12 @@
+# CRITICAL: Never commit real API keys or virtual environments!
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+cache/
+exports/dispatch_audit_log.csv
+exports/latest_dispatch_receipt.json
